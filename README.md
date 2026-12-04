@@ -26,3 +26,9 @@ The project distinguishes naturalistic, enhanced and false olfaction. No operati
 ## Research boundaries
 
 Approximately 400 functional human olfactory receptor types do not imply 400 independent scent primaries. Receptor-level rendering remains speculative. Vacuum cannot be smelled conventionally; toxic compounds must not be delivered to observers. No illustrative scent description should be represented as a validated perceptual reconstruction.
+
+## Acknowledgments
+
+The original Space Nose idea was conceived by clarinetist Quincy Saul.
+
+Dedicated to the memory of Maceo Parker (1943–2026), whose music helped define the sound of funk and carried its spirit across generations.

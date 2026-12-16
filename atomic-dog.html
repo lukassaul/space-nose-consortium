@@ -44,18 +44,18 @@ footer{padding:18px clamp(20px,4vw,48px);border-top:1px solid #d6ae6e38;color:va
 @media(max-width:700px){.top{padding:12px 16px}.brand{letter-spacing:.09em}.stage{min-height:clamp(640px,145vw,820px);aspect-ratio:4/5}.scenery{object-position:100% center}.traveller{width:63%;--end:34%;bottom:10%}.intro{width:auto;max-width:none;left:18px;right:18px;top:22px;grid-template-columns:clamp(94px,27vw,140px) minmax(0,1fr);grid-template-areas:"badge title" "connection connection";gap:12px 16px;align-items:center}.intro h1{font-size:clamp(2.25rem,8.5vw,3.2rem)}.intro-heading p{margin:.5em 0 0}.details{max-width:40ch;padding:12px 14px;border:1px solid #edc37c36;background:#07101bd9;border-radius:4px}.details h2{font-size:1.2rem}.details p{font-size:.84rem;margin-bottom:.5em}.scent{width:12%}}
 @media(prefers-reduced-motion:reduce){.stage:not(.motion-enabled) .traveller,.stage:not(.motion-enabled) .facing,.stage:not(.motion-enabled) .dog,.stage:not(.motion-enabled) .scent i{animation:none}.stage:not(.motion-enabled) .traveller{left:12%}}
 
-.funk-lyrics{border-top:1px solid #edc37c45;padding:clamp(44px,7vw,96px) clamp(20px,5vw,60px);background:radial-gradient(ellipse at 50% 0%,#213048 0%,#0b1425 43%,#080e1a 82%);}
-.lyric-sheet{max-width:800px;margin:0 auto}
-.lyric-heading{padding:0 0 26px;margin:0 0 26px;text-align:center;border-bottom:1px solid #edc37c55}
-.lyric-heading h2{color:var(--gold);font:normal clamp(1.95rem,4vw,3.8rem)/1.07 Georgia,"Times New Roman",serif;margin:0 0 .45em}
-.lyric-heading .nickname{color:var(--gold);font-size:clamp(.85rem,1.6vw,1.05rem);letter-spacing:.13em;text-transform:uppercase;margin:0}
-.verses{width:fit-content;max-width:100%;margin:auto;color:#f2e7cb;font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.05rem,2vw,1.27rem);line-height:1.75}
-.verses p{margin:0 0 1.5em}
-.verses .refrain{font-size:clamp(1.6rem,3vw,2.1rem);color:var(--gold);margin-bottom:0}
-.lyric-credit{color:var(--muted);font-size:.83rem;margin:32px 0 0;text-align:center}
+.funk-lyrics{border-top:1px solid #edc37c35;padding:clamp(28px,4vw,48px) clamp(20px,5vw,68px);background:#080e1a}
+.lyric-sheet{max-width:1120px;margin:0 auto}
+.lyric-heading{padding:0;margin:0 0 20px;text-align:left}
+.lyric-heading h2{color:var(--gold);font:normal clamp(1.35rem,2.4vw,1.9rem)/1.2 Georgia,"Times New Roman",serif;margin:0 0 .4em}
+.lyric-heading .nickname{color:var(--muted);font-size:.77rem;letter-spacing:.1em;text-transform:uppercase;margin:0}
+.verses{max-width:100%;margin:0;color:#d4d0c6;font-family:Georgia,"Times New Roman",serif;font-size:clamp(.93rem,1.4vw,1.04rem);line-height:1.55}
+.verses p{margin:0 0 1.1em}
+.verses .refrain{font-size:clamp(1.2rem,1.8vw,1.5rem);color:var(--gold);margin-bottom:0}
+.lyric-credit{color:var(--muted);font-size:.78rem;margin:20px 0 0;text-align:left}
 
 /* Science of scent and distributed sensing */
-.dog-science{border-top:1px solid #edc37c45;padding:clamp(44px,6vw,84px) clamp(20px,5vw,68px);background:linear-gradient(180deg,#0c1726,#080e1a)}
+.dog-science{border-top:1px solid #edc37c45;padding:clamp(24px,3vw,40px) clamp(20px,5vw,68px) clamp(44px,6vw,84px);background:linear-gradient(180deg,#0c1726,#080e1a)}
 .science-inner{max-width:1120px;margin:auto}
 .dog-science h2{color:var(--gold);font:normal clamp(2rem,4vw,3.8rem)/1.08 Georgia,"Times New Roman",serif;margin:0 0 .45em}
 .dog-science h3{color:#ffdea0;font:normal 1.45rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 .75em}
@@ -82,6 +82,7 @@ footer{padding:18px clamp(20px,4vw,48px);border-top:1px solid #d6ae6e38;color:va
 .science-links a{border:1px solid #edc37c80;padding:8px 14px;border-radius:4px;font-size:.88rem}
 @media(max-width:780px){.science-grid{grid-template-columns:1fr}.dog-pipeline{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.dog-pipeline{grid-template-columns:1fr}}
+.details .science-jump{display:inline-block;margin-left:10px}
 </style>
 </head>
 <body>
@@ -92,53 +93,13 @@ footer{padding:18px clamp(20px,4vw,48px);border-top:1px solid #d6ae6e38;color:va
 <div class="intro">
 <figure class="insignia"><a href="./atomic-dog-insignia.png" title="View the full-size insignia"><img src="./atomic-dog-insignia.png" alt="DOGON Canine Extraterrestrial Funk Detection Unit, Atomic Dog K-9: embroidered insignia featuring Sirius, a cybernetic canine wired to a radio telescope, a flying saucer and pyramids." width="1254" height="1254"></a></figure>
 <div class="intro-heading"><div class="kicker">Space Nose Consortium</div><h1>Atomic Dog</h1><p>Following the scent of the stars.</p></div>
-<div class="details"><h2>The interNose connection</h2><p>What the dog discovers could be transmitted to an Earthside observer through a future olfactory network. Imagine following a chemical trail through a comet's coma or an interstellar molecular cloud.</p><a href="./#internose">Explore interNose →</a></div>
+<div class="details"><h2>The interNose connection</h2><p>What the dog discovers could be transmitted to an Earthside observer through a future olfactory network. Imagine following a chemical trail through a comet's coma or an interstellar molecular cloud.</p><a href="./#internose">Explore interNose →</a> <a class="science-jump" href="#science">Follow the gradient ↓</a></div>
 </div>
 <div class="traveller"><div class="facing"><div class="shadow"></div><img class="dog" src="atomic-dog.png" alt="A cybernetically enhanced dog with a sensor-equipped nose."><div class="scent" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div></div>
 <div class="controls"><button type="button" id="motion" aria-pressed="false">Pause animation</button></div>
 </section>
 
-<section class="funk-lyrics" id="funk-dog-lyrics" aria-labelledby="funk-lyrics-title">
-<div class="lyric-sheet">
-<header class="lyric-heading">
-<h2 id="funk-lyrics-title">Dogon Cosmic Force Guard Funk Dog</h2>
-<p class="nickname">Nicknamed “SNIFF ’EM”</p>
-</header>
-<div class="verses">
-<p>Like most funk-sniffin’ dogs, he's got a habit,<br>
-machine trained, he's gotta have it.<br>
-Pick up the tracks of a comet and track it like a rabbit<br>
-Across the cosmic coastline.</p>
-<p>Canine extraterrestrial funk detector,<br>
-Interstellar molecular collector,<br>
-Receiver of the Golden Nose award<br>
-For discoverin’ the funk where no nose has explored.</p>
-<p>Now he's in line for interplanetary duty,<br>
-Spectral lines are his kind of booty.<br>
-Never miss a spectral line in the line of duty —<br>
-He's a Space Dog.</p>
-<p>Dogon Cosmic Force Guard Funk Dog,<br>
-Keen sense of smell, trackin’ the tell-tale trails<br>
-Of comets with tails.</p>
-<p>Gas clouds, dust clouds,<br>
-Methane, ethane, interstellar propane.<br>
-No molecule too small, no nebula too far,<br>
-Got his golden nose tuned to the Dog Star.</p>
-<p>When other dogs sniff at other dogs' tails,<br>
-He can sniff the tail of a comet<br>
-From a billion miles away.</p>
-<p>Big Bang, big funk,<br>
-Bankin’ on the molecular junk,<br>
-Got his nose wired to a radio telescope.</p>
-<p>And as the solar wind blows,<br>
-Through the interNose,<br>
-He gets a whiff,<br>
-He takes a sniff —</p>
-<p class="refrain"><strong>Atomic Dog.</strong></p>
-</div>
-<p class="lyric-credit">An astronomical reimagining inspired by P-Funk’s “Dope Dog.”</p>
-</div>
-</section>
+
 
 <section class="dog-science" id="science" aria-labelledby="dog-science-title">
 <div class="science-inner">
@@ -182,6 +143,48 @@ He takes a sniff —</p>
 [3] <a href="https://doi.org/10.1029/2021JA029538">Dunlop et al. (2021), curlometer technique</a> ·
 [4] <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8549770/">MMS ground-loop burst data selection (2020)</a>.
 </div>
+</div>
+</section>
+
+<section class="funk-lyrics" id="funk-dog-lyrics" aria-labelledby="funk-lyrics-title">
+<div class="lyric-sheet">
+<header class="lyric-heading">
+<h2 id="funk-lyrics-title">Dogon Cosmic Force Guard Funk Dog</h2>
+<p class="nickname">Nicknamed “SNIFF ’EM”</p>
+</header>
+<div class="verses">
+<p>Like most funk-sniffin’ dogs, he's got a habit,<br>
+machine trained, he's gotta have it.<br>
+Pick up the tracks of a comet and track it like a rabbit<br>
+Across the cosmic coastline.</p>
+<p>Canine extraterrestrial funk detector,<br>
+Interstellar molecular collector,<br>
+Receiver of the Golden Nose award<br>
+For discoverin’ the funk where no nose has explored.</p>
+<p>Now he's in line for interplanetary duty,<br>
+Spectral lines are his kind of booty.<br>
+Never miss a spectral line in the line of duty —<br>
+He's a Space Dog.</p>
+<p>Dogon Cosmic Force Guard Funk Dog,<br>
+Keen sense of smell, trackin’ the tell-tale trails<br>
+Of comets with tails.</p>
+<p>Gas clouds, dust clouds,<br>
+Methane, ethane, interstellar propane.<br>
+No molecule too small, no nebula too far,<br>
+Got his golden nose tuned to the Dog Star.</p>
+<p>When other dogs sniff at other dogs' tails,<br>
+He can sniff the tail of a comet<br>
+From a billion miles away.</p>
+<p>Big Bang, big funk,<br>
+Bankin’ on the molecular junk,<br>
+Got his nose wired to a radio telescope.</p>
+<p>And as the solar wind blows,<br>
+Through the interNose,<br>
+He gets a whiff,<br>
+He takes a sniff —</p>
+<p class="refrain"><strong>Atomic Dog.</strong></p>
+</div>
+<p class="lyric-credit">An astronomical reimagining inspired by P-Funk’s “Dope Dog.”</p>
 </div>
 </section>
 </main>

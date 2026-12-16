@@ -43,6 +43,16 @@ footer{padding:18px clamp(20px,4vw,48px);border-top:1px solid #d6ae6e38;color:va
 @media(min-width:701px) and (max-width:1000px){.stage{min-height:620px}.intro{width:80%}}
 @media(max-width:700px){.top{padding:12px 16px}.brand{letter-spacing:.09em}.stage{min-height:clamp(640px,145vw,820px);aspect-ratio:4/5}.scenery{object-position:100% center}.traveller{width:63%;--end:34%;bottom:10%}.intro{width:auto;max-width:none;left:18px;right:18px;top:22px;grid-template-columns:clamp(94px,27vw,140px) minmax(0,1fr);grid-template-areas:"badge title" "connection connection";gap:12px 16px;align-items:center}.intro h1{font-size:clamp(2.25rem,8.5vw,3.2rem)}.intro-heading p{margin:.5em 0 0}.details{max-width:40ch;padding:12px 14px;border:1px solid #edc37c36;background:#07101bd9;border-radius:4px}.details h2{font-size:1.2rem}.details p{font-size:.84rem;margin-bottom:.5em}.scent{width:12%}}
 @media(prefers-reduced-motion:reduce){.stage:not(.motion-enabled) .traveller,.stage:not(.motion-enabled) .facing,.stage:not(.motion-enabled) .dog,.stage:not(.motion-enabled) .scent i{animation:none}.stage:not(.motion-enabled) .traveller{left:12%}}
+
+.funk-lyrics{border-top:1px solid #edc37c45;padding:clamp(44px,7vw,96px) clamp(20px,5vw,60px);background:radial-gradient(ellipse at 50% 0%,#213048 0%,#0b1425 43%,#080e1a 82%);}
+.lyric-sheet{max-width:800px;margin:0 auto}
+.lyric-heading{padding:0 0 26px;margin:0 0 26px;text-align:center;border-bottom:1px solid #edc37c55}
+.lyric-heading h2{color:var(--gold);font:normal clamp(1.95rem,4vw,3.8rem)/1.07 Georgia,"Times New Roman",serif;margin:0 0 .45em}
+.lyric-heading .nickname{color:var(--gold);font-size:clamp(.85rem,1.6vw,1.05rem);letter-spacing:.13em;text-transform:uppercase;margin:0}
+.verses{width:fit-content;max-width:100%;margin:auto;color:#f2e7cb;font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.05rem,2vw,1.27rem);line-height:1.75}
+.verses p{margin:0 0 1.5em}
+.verses .refrain{font-size:clamp(1.6rem,3vw,2.1rem);color:var(--gold);margin-bottom:0}
+.lyric-credit{color:var(--muted);font-size:.83rem;margin:32px 0 0;text-align:center}
 </style>
 </head>
 <body>
@@ -59,6 +69,47 @@ footer{padding:18px clamp(20px,4vw,48px);border-top:1px solid #d6ae6e38;color:va
 <div class="controls"><button type="button" id="motion" aria-pressed="false">Pause animation</button></div>
 </section>
 
+<section class="funk-lyrics" id="funk-dog-lyrics" aria-labelledby="funk-lyrics-title">
+<div class="lyric-sheet">
+<header class="lyric-heading">
+<h2 id="funk-lyrics-title">Dogon Cosmic Force Guard Funk Dog</h2>
+<p class="nickname">Nicknamed “SNIFF ’EM”</p>
+</header>
+<div class="verses">
+<p>Like most funk-sniffin’ dogs, he's got a habit,<br>
+machine trained, he's gotta have it.<br>
+Pick up the tracks of a comet and track it like a rabbit<br>
+Across the cosmic coastline.</p>
+<p>Canine extraterrestrial funk detector,<br>
+Interstellar molecular collector,<br>
+Receiver of the Golden Nose award<br>
+For discoverin’ the funk where no nose has explored.</p>
+<p>Now he's in line for interplanetary duty,<br>
+Spectral lines are his kind of booty.<br>
+Never miss a spectral line in the line of duty —<br>
+He's a Space Dog.</p>
+<p>Dogon Cosmic Force Guard Funk Dog,<br>
+Keen sense of smell, trackin’ the tell-tale trails<br>
+Of comets with tails.</p>
+<p>Gas clouds, dust clouds,<br>
+Methane, ethane, interstellar propane.<br>
+No molecule too small, no nebula too far,<br>
+Got his golden nose tuned to the Dog Star.</p>
+<p>When other dogs sniff at other dogs' tails,<br>
+He can sniff the tail of a comet<br>
+From a billion miles away.</p>
+<p>Big Bang, big funk,<br>
+Bankin’ on the molecular junk,<br>
+Got his nose wired to a radio telescope.</p>
+<p>And as the solar wind blows,<br>
+Through the interNose,<br>
+He gets a whiff,<br>
+He takes a sniff —</p>
+<p class="refrain"><strong>Atomic Dog.</strong></p>
+</div>
+<p class="lyric-credit">An astronomical reimagining inspired by P-Funk’s “Dope Dog.”</p>
+</div>
+</section>
 </main>
 <footer>Original speculative concept artwork. A playful cultural tribute to cosmic funk; no community, artist or agency endorsement is implied. Depicted technology is fictional.</footer>
 <script>

@@ -15,11 +15,11 @@ a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}butto
 main{max-width:1600px;margin:auto}
 .stage{position:relative;overflow:hidden;isolation:isolate;min-height:500px;aspect-ratio:16/9;background:#101b30}
 .scenery{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
-.stage:before{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(180deg,#06101cc7 0%,transparent 42%,transparent 76%,#07111dcd 100%)}
-.intro{position:absolute;z-index:3;top:clamp(22px,5vw,76px);left:clamp(22px,5vw,76px);max-width:76%;text-shadow:0 2px 18px #050e16}
+.stage:before{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(170deg,#06101ce0 0%,#06101c77 25%,transparent 56%),linear-gradient(180deg,transparent 76%,#07111dcd 100%)}
+.intro{position:absolute;z-index:3;top:clamp(24px,3.8vw,60px);left:clamp(22px,4vw,64px);width:min(72%,860px);display:grid;grid-template-columns:clamp(126px,17vw,235px) minmax(0,1fr);grid-template-areas:"badge title" "badge connection";align-items:start;gap:14px clamp(18px,2.4vw,36px);text-shadow:0 2px 12px #020711,0 1px 5px #020711}.intro-heading{grid-area:title;min-width:0}
 .kicker{font-size:clamp(.65rem,1.4vw,.85rem);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
-h1{font-family:Georgia,"Times New Roman",serif;text-transform:uppercase;font-size:clamp(3.2rem,8vw,8rem);line-height:.83;letter-spacing:-.05em;margin:.2em 0;color:#ffdea0;font-weight:normal}
-.intro p{font-size:clamp(.85rem,1.7vw,1.2rem);margin:.7em 0;max-width:32ch;color:#fff4dc}
+h1{font-family:Georgia,"Times New Roman",serif;text-transform:uppercase;font-size:clamp(2.6rem,5.6vw,5.8rem);line-height:.83;letter-spacing:-.05em;margin:.2em 0;color:#ffdea0;font-weight:normal}
+.intro-heading p{font-size:clamp(.86rem,1.5vw,1.15rem);margin:.7em 0 0;color:#fff4dc}
 .traveller{position:absolute;z-index:2;bottom:5%;left:5%;width:41%;--end:56%;animation:roam 24s ease-in-out infinite;will-change:left}
 .facing{position:relative;animation:turn 24s step-end infinite}
 .dog{display:block;width:100%;height:auto;filter:drop-shadow(0 13px 10px #0008);transform-origin:50% 84%;animation:sniff 2.8s ease-in-out infinite}
@@ -35,12 +35,12 @@ h1{font-family:Georgia,"Times New Roman",serif;text-transform:uppercase;font-siz
 .controls{position:absolute;z-index:4;right:clamp(18px,4vw,48px);bottom:14px}
 .controls button{cursor:pointer;background:#081421dd;color:#e3e9ee;border:1px solid #aeb8c95c;padding:9px 16px;border-radius:4px;box-shadow:0 3px 20px #0003;font-size:.82rem}
 .stage.paused .traveller,.stage.paused .facing,.stage.paused .dog,.stage.paused .scent i{animation-play-state:paused}
-.details{max-width:1100px;margin:auto;padding:clamp(24px,5vw,55px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,5vw,70px)}
-.insignia{margin:0;display:grid;place-items:center}.insignia a{display:block;width:min(100%,410px);border:0;transition:filter .2s ease}.insignia a:hover{filter:brightness(1.1)}.insignia img{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 24px #0006)}
-.details h2{color:var(--gold);font:normal clamp(1.6rem,3vw,2.4rem)/1.2 Georgia,serif;margin:0 0 .4em}
-.details p{color:#c6ced9;margin:0 0 1em}.details a{border-bottom:1px solid #edc37c77}
+.details{grid-area:connection;max-width:47ch;line-height:1.55}
+.insignia{grid-area:badge;margin:0;display:grid;place-items:center}.insignia a{display:block;width:100%;border:0;transition:filter .2s ease}.insignia a:hover{filter:brightness(1.1)}.insignia img{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 24px #0006)}
+.details h2{color:var(--gold);font:normal clamp(1.2rem,1.8vw,1.75rem)/1.2 Georgia,serif;margin:0 0 .35em}
+.details p{color:#f3f0e9;margin:0 0 .5em;font-size:clamp(.82rem,1.2vw,1rem)}.details a{font-size:clamp(.8rem,1.2vw,.95rem);border-bottom:1px solid #edc37c77}
 footer{padding:18px clamp(20px,4vw,48px);border-top:1px solid #d6ae6e38;color:var(--muted);font-size:.78rem}
-@media(max-width:700px){.top{padding:12px 16px}.brand{letter-spacing:.09em}.stage{min-height:480px;aspect-ratio:4/5}.scenery{object-position:100% center}.traveller{width:63%;--end:34%;bottom:10%}.intro{max-width:88%;left:20px;top:28px}.details{grid-template-columns:1fr}.scent{width:12%}}
+@media(max-width:700px){.top{padding:12px 16px}.brand{letter-spacing:.09em}.stage{min-height:clamp(640px,145vw,820px);aspect-ratio:4/5}.scenery{object-position:100% center}.traveller{width:63%;--end:34%;bottom:10%}.intro{width:auto;max-width:none;left:18px;right:18px;top:22px;grid-template-columns:clamp(94px,27vw,140px) minmax(0,1fr);grid-template-areas:"badge title" "connection connection";gap:12px 16px;align-items:center}.intro h1{font-size:clamp(2.25rem,8.5vw,3.2rem)}.intro-heading p{margin:.5em 0 0}.details{max-width:40ch;padding:12px 14px;border:1px solid #edc37c36;background:#07101bd9;border-radius:4px}.details h2{font-size:1.2rem}.details p{font-size:.84rem;margin-bottom:.5em}.scent{width:12%}}
 @media(prefers-reduced-motion:reduce){.stage:not(.motion-enabled) .traveller,.stage:not(.motion-enabled) .facing,.stage:not(.motion-enabled) .dog,.stage:not(.motion-enabled) .scent i{animation:none}.stage:not(.motion-enabled) .traveller{left:12%}}
 </style>
 </head>
@@ -49,14 +49,15 @@ footer{padding:18px clamp(20px,4vw,48px);border-top:1px solid #d6ae6e38;color:va
 <main>
 <section class="stage" id="stage" aria-label="Animated fictional cosmic scene">
 <img class="scenery" src="atomic-dog-sky.png" alt="Golden Egyptian-inspired astronauts observing a luminous sky from a distant lunar desert.">
-<div class="intro"><div class="kicker">Space Nose Consortium</div><h1>Atomic Dog</h1><p>Following the scent of the stars.</p></div>
+<div class="intro">
+<figure class="insignia"><a href="./atomic-dog-insignia.png" title="View the full-size insignia"><img src="./atomic-dog-insignia.png" alt="DOGON Canine Extraterrestrial Funk Detection Unit, Atomic Dog K-9: embroidered insignia featuring Sirius, a cybernetic canine wired to a radio telescope, a flying saucer and pyramids." width="1254" height="1254"></a></figure>
+<div class="intro-heading"><div class="kicker">Space Nose Consortium</div><h1>Atomic Dog</h1><p>Following the scent of the stars.</p></div>
+<div class="details"><h2>The interNose connection</h2><p>What the dog discovers could be transmitted to an Earthside observer through a future olfactory network. Imagine following a chemical trail through a comet's coma or an interstellar molecular cloud.</p><a href="./#internose">Explore interNose →</a></div>
+</div>
 <div class="traveller"><div class="facing"><div class="shadow"></div><img class="dog" src="atomic-dog.png" alt="A cybernetically enhanced dog with a sensor-equipped nose."><div class="scent" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div></div>
 <div class="controls"><button type="button" id="motion" aria-pressed="false">Pause animation</button></div>
 </section>
-<section class="details">
-<figure class="insignia"><a href="./atomic-dog-insignia.png" title="View the full-size insignia"><img src="./atomic-dog-insignia.png" alt="DOGON Canine Extraterrestrial Funk Detection Unit, Atomic Dog K-9: embroidered insignia featuring Sirius, a cybernetic canine wired to a radio telescope, a flying saucer and pyramids." width="1254" height="1254"></a></figure>
-<div><h2>The interNose connection</h2><p>What the dog discovers could be transmitted to an Earthside observer through a future olfactory network. Imagine following a chemical trail through a comet's coma or an interstellar molecular cloud.</p><a href="./#internose">Explore interNose →</a></div>
-</section>
+
 </main>
 <footer>Original speculative concept artwork. A playful cultural tribute to cosmic funk; no community, artist or agency endorsement is implied. Depicted technology is fictional.</footer>
 <script>

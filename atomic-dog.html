@@ -53,6 +53,35 @@ footer{padding:18px clamp(20px,4vw,48px);border-top:1px solid #d6ae6e38;color:va
 .verses p{margin:0 0 1.5em}
 .verses .refrain{font-size:clamp(1.6rem,3vw,2.1rem);color:var(--gold);margin-bottom:0}
 .lyric-credit{color:var(--muted);font-size:.83rem;margin:32px 0 0;text-align:center}
+
+/* Science of scent and distributed sensing */
+.dog-science{border-top:1px solid #edc37c45;padding:clamp(44px,6vw,84px) clamp(20px,5vw,68px);background:linear-gradient(180deg,#0c1726,#080e1a)}
+.science-inner{max-width:1120px;margin:auto}
+.dog-science h2{color:var(--gold);font:normal clamp(2rem,4vw,3.8rem)/1.08 Georgia,"Times New Roman",serif;margin:0 0 .45em}
+.dog-science h3{color:#ffdea0;font:normal 1.45rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 .75em}
+.science-lead{font-size:clamp(1.05rem,1.8vw,1.26rem);color:#e5e9ec;max-width:76ch;margin:0 0 32px}
+.science-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:26px 0}
+.science-panel{border:1px solid #edc37c35;border-radius:6px;padding:clamp(20px,3vw,30px);background:#101d2c}
+.science-panel p{color:#dce1e8;margin:0 0 1em}.science-panel p:last-child{margin-bottom:0}
+.gradient-example{margin:20px 0 0;padding:16px 0 0;border-top:1px solid #edc37c35}
+.grad-label{font-size:.77rem;letter-spacing:.1em;color:var(--cyan);text-transform:uppercase;margin-bottom:12px}
+.grad-row{display:grid;grid-template-columns:minmax(0,1fr) 2em minmax(0,1fr);align-items:center;gap:8px;margin:0 0 14px;text-align:center}
+.grad-point{background:#0b1523;border:1px solid #aeb8c945;padding:9px 5px;border-radius:4px;color:#cbd6df;font-size:.76rem}
+.grad-point b{display:block;color:#ffdea0;font:normal clamp(1.1rem,2.1vw,1.5rem)/1.4 Georgia,serif}
+.grad-arrow{color:var(--cyan);font-size:1.35rem}
+.grad-equation{text-align:center;color:var(--cyan);font-size:1rem;font-variant-numeric:tabular-nums}
+.science-note{color:var(--muted);font-size:.82rem;margin-top:12px}
+.dog-lab{border-top:1px solid #edc37c45;padding-top:30px;margin-top:34px}
+.dog-lab>p{max-width:88ch;color:#dce1e8}
+.dog-pipeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:20px 0}
+.dog-pipeline li{background:#101d2c;border:1px solid #edc37c35;border-top:2px solid var(--cyan);padding:17px;border-radius:4px}
+.dog-pipeline strong{display:block;color:var(--gold);margin-bottom:7px}.dog-pipeline span{font-size:.87rem;color:#cbd6df}
+.science-sources{border-top:1px solid #edc37c35;padding-top:16px;margin-top:28px;color:var(--muted);font-size:.8rem}
+.science-sources a{text-decoration:underline;text-underline-offset:2px}
+.science-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.science-links a{border:1px solid #edc37c80;padding:8px 14px;border-radius:4px;font-size:.88rem}
+@media(max-width:780px){.science-grid{grid-template-columns:1fr}.dog-pipeline{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.dog-pipeline{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -108,6 +137,51 @@ He takes a sniff —</p>
 <p class="refrain"><strong>Atomic Dog.</strong></p>
 </div>
 <p class="lyric-credit">An astronomical reimagining inspired by P-Funk’s “Dope Dog.”</p>
+</div>
+</section>
+
+<section class="dog-science" id="science" aria-labelledby="dog-science-title">
+<div class="science-inner">
+<h2 id="dog-science-title">Follow the gradient.</h2>
+<p class="science-lead">A good scent dog doesn’t merely detect a molecule. It follows changes in the signal, separates patterns from background, and decides where to sample next. Could that style of intelligence help us discover structure in the enormous archives of space physics?</p>
+<div class="science-grid">
+<article class="science-panel">
+<h3>The nose as a differential instrument</h3>
+<p>Canine sniffing draws separate air samples through the two nostrils, providing a possible basis for comparing signals across space. In controlled tracking experiments, dogs have inferred the direction of a human scent trail from just five successive footprints. <a href="https://pubmed.ncbi.nlm.nih.gov/20007171/">[1]</a> <a href="https://pubmed.ncbi.nlm.nih.gov/15741595/">[2]</a></p>
+<p>The lesson for Atomic Dog is active sensing: compare neighboring samples, remember the recent pattern, and seek the next informative measurement. Real odor plumes are turbulent and intermittent, so simply following the strongest signal isn't always the best strategy.</p>
+<div class="gradient-example">
+<div class="grad-label">Illustrative particle density measurements</div>
+<div class="grad-row"><div class="grad-point">Location A<b>4 cm<sup>−3</sup></b></div><div class="grad-arrow" aria-label="100 kilometers apart">→</div><div class="grad-point">Location B<b>8 cm<sup>−3</sup></b></div></div>
+<div class="grad-equation">Δn / Δx = 0.04 cm<sup>−3</sup> km<sup>−1</sup></div>
+<div class="science-note">Two synchronized measurements 100 km apart, along one direction. The difference reveals a local change, not the full three-dimensional gradient.</div>
+</div>
+</article>
+<article class="science-panel">
+<h3>Space physics already follows the trail</h3>
+<p>In a plasma, the gradient of density or pressure, a rotation of the magnetic field, or a discontinuity can be much more revealing than a single absolute reading. Such signatures help identify shocks, boundaries and current sheets.</p>
+<p>ESA's Cluster and NASA's Magnetospheric Multiscale (MMS) missions use measurements from separated spacecraft to estimate spatial derivatives. The curlometer, for example, estimates current density from the magnetic field curl: <strong>J ≈ (∇ × B) / μ<sub>0</sub></strong> in the low-frequency approximation. <a href="https://doi.org/10.1029/2021JA029538">[3]</a></p>
+<p>Known separation, synchronization, calibration and sufficiently resolved structures matter. Absolute levels remain essential for the physical interpretation; a change in time at a single spacecraft is not automatically a change in space.</p>
+<p>MMS has also demonstrated machine learning for identifying magnetopause crossings and prioritizing high-resolution data for downlink. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8549770/">[4]</a> Atomic Dog imagines extending this idea to discovery across datasets.</p>
+</article>
+</div>
+<div class="dog-lab">
+<h3>Canine-assisted data exploration: a future experiment</h3>
+<p>What if interNose could turn selected features of a vast plasma or spectral dataset into a sequence of repeatable scent patterns? Rather than reproduce the chemistry literally, a safe, calibrated palette could encode changes, ratios and unusual combinations. Reward-trained scent dogs might learn to flag patterns; a cybernetic counterpart could learn to search the same feature space and recommend observations for scientists to investigate.</p>
+<ol class="dog-pipeline">
+<li><strong>Sample</strong><span>Time series, spectra and measurements from multiple spacecraft.</span></li>
+<li><strong>Encode</strong><span>Extract gradients, ratios, variability and uncertainty into interNose patterns.</span></li>
+<li><strong>Sniff</strong><span>Compare trained canine responses with machine pattern detection.</span></li>
+<li><strong>Follow up</strong><span>Return candidate events to the original data for scientific review.</span></li>
+</ol>
+<p>This is a research hypothesis, not a demonstrated capability. Initial experiments would use animal-safe cues, welfare oversight, blinded trials and unseen data, measuring false alarms as well as discoveries against conventional algorithms. The aim is complementary pattern recognition, not replacing physical measurements or analysis.</p>
+<div class="science-links"><a href="./vlna.html">Very Large Nose Array →</a><a href="./#internose">Explore interNose →</a></div>
+</div>
+<div class="science-sources"><strong>Research foundations</strong><br>
+[1] <a href="https://pubmed.ncbi.nlm.nih.gov/20007171/">Craven, Paterson &amp; Settles (2010), canine sniffing aerodynamics</a> ·
+[2] <a href="https://pubmed.ncbi.nlm.nih.gov/15741595/">Hepper &amp; Wells (2005), odor-trail direction</a> ·
+[3] <a href="https://doi.org/10.1029/2021JA029538">Dunlop et al. (2021), curlometer technique</a> ·
+[4] <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8549770/">MMS ground-loop burst data selection (2020)</a>.
+</div>
 </div>
 </section>
 </main>
